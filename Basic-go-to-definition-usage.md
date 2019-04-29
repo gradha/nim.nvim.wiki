@@ -48,20 +48,4 @@ buffer. This can be avoided in two ways:
   to your buffer and keep the split window, so you might as well close the
   window directly typing `:q`.
 
-This plugin provides several convience mapping which could be used to create
-your preferred custom mapping:
-
-- `<Plug>NimGoToDefBuf`: Go to definition using the current buffer.
-- `<Plug>NimGoToDefSplit`: Open the definition in a horizontal split.
-- `<Plug>NimGoToDefVSplit`: Open the definition in a vertical split.
-
-For example, if you prefer having a mapping to split the window vertically,
-add this to your `init.vim` file:
-
-```vim
-nmap gV <Plug>NimGoToDefVSplit
-```
-
-Which will map `gV` to the desired function.
-
 [0]: https://github.com/nim-lang/Nim/blob/aa072b952555804e516861d9ed62846e341f7938/lib/pure/unicode.nim#L1546
